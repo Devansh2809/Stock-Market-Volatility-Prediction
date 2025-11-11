@@ -1,0 +1,9 @@
+flask
+yfinance
+joblib
+pandas
+numpy
+scikit-learn
+plotly
+requests
+beautifulsoup4
